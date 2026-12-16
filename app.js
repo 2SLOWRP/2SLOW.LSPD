@@ -559,7 +559,7 @@
 /* ============ Roster + Discord login (red/blue/gold site) ============ */
 (function(){
   'use strict';
-  function esc(s){ return String(s).replace(/[&<>\"]/, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function esc(s){ return String(s).replace(/[&<>\"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   var CONVEX_URL = (window.LSPD_CONVEX_URL || 'REPLACE_WITH_YOUR_CONVEX_URL');
   var DISCORD_CLIENT_ID = (window.LSPD_DISCORD_CLIENT_ID || 'REPLACE_WITH_DISCORD_CLIENT_ID');
   var REDIRECT_URI = (window.LSPD_REDIRECT_URI || (location.origin + location.pathname));
